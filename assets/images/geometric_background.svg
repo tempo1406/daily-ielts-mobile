@@ -1,0 +1,15 @@
+<svg width="375" height="812" viewBox="0 0 375 812" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="polyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#667eea" stop-opacity="0.1"/>
+<stop offset="100%" stop-color="#764ba2" stop-opacity="0.3"/>
+</linearGradient>
+</defs>
+<rect width="375" height="812" fill="url(#polyGradient)"/>
+<path d="M0 0 L150 0 L0 200 Z" fill="rgba(102, 126, 234, 0.2)"/>
+<path d="M375 0 L200 0 L375 250 Z" fill="rgba(118, 75, 162, 0.2)"/>
+<path d="M0 812 L0 600 L250 812 Z" fill="rgba(79, 172, 254, 0.15)"/>
+<path d="M375 812 L375 550 L150 812 Z" fill="rgba(0, 242, 254, 0.1)"/>
+<path d="M150 0 L250 200 L0 200 Z" fill="rgba(255, 255, 255, 0.05)"/>
+<path d="M200 0 L375 250 L250 350 Z" fill="rgba(255, 255, 255, 0.05)"/>
+</svg>

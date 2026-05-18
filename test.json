@@ -1,0 +1,540 @@
+{
+    "id": "cmg4ua62k0000hce66sb35kax",
+    "title": "Listening - output_listening1",
+    "description": "Imported from Crawl_Data/output_listening1.json",
+    "duration": 30,
+    "questions": [
+        {
+            "id": "cmg4ua68x0001hce6ypof0exo",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 1,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0101.mp3",
+                "context_left": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\nSHORT STAY ACCOMMODATION\nFamily Name: Mackinlay First Name: ____1____ Country of Origin: ____2____ Date of Arrival: ____3____ Number of Tenants: ____4____ Length of Stay: 2 weeks Purpose of Visit: ____5____ Type of Accommodation: ____6____ Number of Bedrooms: one or two Car Parking: off-street and ____7____ General Area: near the beach Other Requirements: near ____8____ Name of Town: ____9____ Client's Email: [email protected] Price Range: up to $ ____10____ a week",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "SYLVIA"
+            },
+            "points": 1,
+            "order": 1
+        },
+        {
+            "id": "cmg4ua68x0002hce6ztw99lm0",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 1,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0101.mp3",
+                "context_left": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\nSHORT STAY ACCOMMODATION\nFamily Name: Mackinlay First Name: ____1____ Country of Origin: ____2____ Date of Arrival: ____3____ Number of Tenants: ____4____ Length of Stay: 2 weeks Purpose of Visit: ____5____ Type of Accommodation: ____6____ Number of Bedrooms: one or two Car Parking: off-street and ____7____ General Area: near the beach Other Requirements: near ____8____ Name of Town: ____9____ Client's Email: [email protected] Price Range: up to $ ____10____ a week",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "ENGLAND"
+            },
+            "points": 1,
+            "order": 2
+        },
+        {
+            "id": "cmg4ua68x0003hce6qt18nika",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 1,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0101.mp3",
+                "context_left": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\nSHORT STAY ACCOMMODATION\nFamily Name: Mackinlay First Name: ____1____ Country of Origin: ____2____ Date of Arrival: ____3____ Number of Tenants: ____4____ Length of Stay: 2 weeks Purpose of Visit: ____5____ Type of Accommodation: ____6____ Number of Bedrooms: one or two Car Parking: off-street and ____7____ General Area: near the beach Other Requirements: near ____8____ Name of Town: ____9____ Client's Email: [email protected] Price Range: up to $ ____10____ a week",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "26TH (OF) JULY [OR] JULY 26(TH) [OR] 26 JULY"
+            },
+            "points": 1,
+            "order": 3
+        },
+        {
+            "id": "cmg4ua68x000bhce6c8o69met",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 2,
+            "questionType": "MULTIPLE_CHOICE",
+            "content": {
+                "images": [],
+                "prompt": "Refreshments will be served",
+                "tables": [],
+                "options": [
+                    "A. at the front counter.",
+                    "B. in the lobby.",
+                    "C. at the back of the hall."
+                ],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0102.mp3",
+                "context_left": "",
+                "context_right": "Choose the correct letter, A, B or C."
+            },
+            "correctAnswer": {
+                "answer": "B"
+            },
+            "points": 1,
+            "order": 11
+        },
+        {
+            "id": "cmg4ua68x000chce6h9wp765y",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 2,
+            "questionType": "MULTIPLE_CHOICE",
+            "content": {
+                "images": [],
+                "prompt": "Nick Noble advertised",
+                "tables": [],
+                "options": [
+                    "A. on the radio.",
+                    "B. on a billboard.",
+                    "C. in the newspaper."
+                ],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0102.mp3",
+                "context_left": "",
+                "context_right": "Choose the correct letter, A, B or C."
+            },
+            "correctAnswer": {
+                "answer": "A"
+            },
+            "points": 1,
+            "order": 12
+        },
+        {
+            "id": "cmg4ua68x000fhce6s2s0vzy4",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 2,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [
+                    [
+                        [
+                            "Activity",
+                            "Day(s)",
+                            "Duration",
+                            "Contact person"
+                        ],
+                        [
+                            "15",
+                            "Tuesday & Saturday",
+                            "about 3-5 hours",
+                            "coordinator"
+                        ],
+                        [
+                            "16",
+                            "Thursday & Sunday",
+                            "up to 3 hours",
+                            "17"
+                        ],
+                        [
+                            "Wanderers",
+                            "Sunday",
+                            "18",
+                            "leader"
+                        ],
+                        [
+                            "19Weekends",
+                            "Saturday & Sunday",
+                            "all weekend",
+                            "20"
+                        ]
+                    ]
+                ],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0102.mp3",
+                "context_left": "Complete the table below. Write NO MORE THAN ONE WORD AND/OR A NUMBER for each answer.",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "TRAMPING"
+            },
+            "points": 1,
+            "order": 15
+        },
+        {
+            "id": "cmg4ua68y000ghce66mx3vs8s",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 2,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [
+                    [
+                        [
+                            "Activity",
+                            "Day(s)",
+                            "Duration",
+                            "Contact person"
+                        ],
+                        [
+                            "15",
+                            "Tuesday & Saturday",
+                            "about 3-5 hours",
+                            "coordinator"
+                        ],
+                        [
+                            "16",
+                            "Thursday & Sunday",
+                            "up to 3 hours",
+                            "17"
+                        ],
+                        [
+                            "Wanderers",
+                            "Sunday",
+                            "18",
+                            "leader"
+                        ],
+                        [
+                            "19Weekends",
+                            "Saturday & Sunday",
+                            "all weekend",
+                            "20"
+                        ]
+                    ]
+                ],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0102.mp3",
+                "context_left": "Complete the table below. Write NO MORE THAN ONE WORD AND/OR A NUMBER for each answer.",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "WALKING/WALKS"
+            },
+            "points": 1,
+            "order": 16
+        },
+        {
+            "id": "cmg4ua68y000hhce6468jencm",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 2,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [
+                    [
+                        [
+                            "Activity",
+                            "Day(s)",
+                            "Duration",
+                            "Contact person"
+                        ],
+                        [
+                            "15",
+                            "Tuesday & Saturday",
+                            "about 3-5 hours",
+                            "coordinator"
+                        ],
+                        [
+                            "16",
+                            "Thursday & Sunday",
+                            "up to 3 hours",
+                            "17"
+                        ],
+                        [
+                            "Wanderers",
+                            "Sunday",
+                            "18",
+                            "leader"
+                        ],
+                        [
+                            "19Weekends",
+                            "Saturday & Sunday",
+                            "all weekend",
+                            "20"
+                        ]
+                    ]
+                ],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0102.mp3",
+                "context_left": "Complete the table below. Write NO MORE THAN ONE WORD AND/OR A NUMBER for each answer.",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "ORGANIZER/ORGANISER"
+            },
+            "points": 1,
+            "order": 17
+        },
+        {
+            "id": "cmg4ua68y000lhce61tb0oyy7",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 3,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0103.mp3",
+                "context_left": "Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n'Globalisation and Educational Change'\n● GEC 692 New Code: __ __21__ __ ● Aims—Analysis of educational problems arising from globalisation ● Chance to research and __ __22__ __ progress of educational change ● Investigate influence of culture and __ __23__ __ on education ● Argue advantages and disadvantages of reorganisation of public education in own country with regard to globalisation ● Consider the __ __24__ __ of globalisation on diversity of national curricula across richer and poorer countries ● Assignment # 1 = power point presentation (ungraded) + __ __25__ __ (30%) ● Assignment # 2 = take part in __ __26__ __ (20%) + essay (50%)",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "ED( )995"
+            },
+            "points": 1,
+            "order": 21
+        },
+        {
+            "id": "cmg4ua68y000mhce6t4kpzpkr",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 3,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0103.mp3",
+                "context_left": "Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n'Globalisation and Educational Change'\n● GEC 692 New Code: __ __21__ __ ● Aims—Analysis of educational problems arising from globalisation ● Chance to research and __ __22__ __ progress of educational change ● Investigate influence of culture and __ __23__ __ on education ● Argue advantages and disadvantages of reorganisation of public education in own country with regard to globalisation ● Consider the __ __24__ __ of globalisation on diversity of national curricula across richer and poorer countries ● Assignment # 1 = power point presentation (ungraded) + __ __25__ __ (30%) ● Assignment # 2 = take part in __ __26__ __ (20%) + essay (50%)",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "DOCUMENT"
+            },
+            "points": 1,
+            "order": 22
+        },
+        {
+            "id": "cmg4ua68y000nhce6now9hpio",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 3,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0103.mp3",
+                "context_left": "Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n'Globalisation and Educational Change'\n● GEC 692 New Code: __ __21__ __ ● Aims—Analysis of educational problems arising from globalisation ● Chance to research and __ __22__ __ progress of educational change ● Investigate influence of culture and __ __23__ __ on education ● Argue advantages and disadvantages of reorganisation of public education in own country with regard to globalisation ● Consider the __ __24__ __ of globalisation on diversity of national curricula across richer and poorer countries ● Assignment # 1 = power point presentation (ungraded) + __ __25__ __ (30%) ● Assignment # 2 = take part in __ __26__ __ (20%) + essay (50%)",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "SOCIO(-)ECONOMIC STRUCTURES"
+            },
+            "points": 1,
+            "order": 23
+        },
+        {
+            "id": "cmg4ua68y000rhce6fztzsybg",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 3,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [
+                    [
+                        [
+                            "Author",
+                            "Title",
+                            "Date"
+                        ],
+                        [
+                            "(27) _________",
+                            "Comparative Education",
+                            "2007"
+                        ],
+                        [
+                            "Elliot",
+                            "Educational Issues of the New Millennium",
+                            "(28)__________"
+                        ],
+                        [
+                            "(29) _________",
+                            "Education and Globalisation",
+                            "2009"
+                        ],
+                        [
+                            "York",
+                            "Globalisation and 30_________",
+                            "2010"
+                        ]
+                    ]
+                ],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0103.mp3",
+                "context_left": "Complete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "TOWER"
+            },
+            "points": 1,
+            "order": 27
+        },
+        {
+            "id": "cmg4ua68y000shce6dq2l6ts5",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 3,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [
+                    [
+                        [
+                            "Author",
+                            "Title",
+                            "Date"
+                        ],
+                        [
+                            "(27) _________",
+                            "Comparative Education",
+                            "2007"
+                        ],
+                        [
+                            "Elliot",
+                            "Educational Issues of the New Millennium",
+                            "(28)__________"
+                        ],
+                        [
+                            "(29) _________",
+                            "Education and Globalisation",
+                            "2009"
+                        ],
+                        [
+                            "York",
+                            "Globalisation and 30_________",
+                            "2010"
+                        ]
+                    ]
+                ],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0103.mp3",
+                "context_left": "Complete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "2008"
+            },
+            "points": 1,
+            "order": 28
+        },
+        {
+            "id": "cmg4ua68y000vhce68s4185o1",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 4,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0104.mp3",
+                "context_left": "Complete the summary below. Write NO MORE THAN TWO WORDS for each answer. Every day the human body is fighting off __ __31__ __ by destructive pathogens. A person in good health has natural protection in the form of an immune system which works best against familiar microorganisms which may have been encountered during a previous __ __32__ __ or passed on by the mother before or after birth. Vaccination is a way to cause __ __33__ __ immunisation by introducing a small amount of pathogen into the body—just enough for the body's __ __34__ __ to react by making antibodies. Passive immnnisation can be used as a way of treating someone who is already sick. Proteins from animal __ __35__ __ are introduced into the patient to give him the necessary antibodies to fight the disease. Dr. Edward Jenner observed that people who had suffered and recovered from a serious disease called smallpox did not get it again. He also noted that victims of a milder disease, cowpox, which they caught from __ __36__ __ , were immune to smallpox. He carried out a successful __ __37__ __ by deliberately giving a child cowpox in order to make him immune to smallpox.",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "ATTACKS"
+            },
+            "points": 1,
+            "order": 31
+        },
+        {
+            "id": "cmg4ua68y000whce6rsofm4tq",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 4,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0104.mp3",
+                "context_left": "Complete the summary below. Write NO MORE THAN TWO WORDS for each answer. Every day the human body is fighting off __ __31__ __ by destructive pathogens. A person in good health has natural protection in the form of an immune system which works best against familiar microorganisms which may have been encountered during a previous __ __32__ __ or passed on by the mother before or after birth. Vaccination is a way to cause __ __33__ __ immunisation by introducing a small amount of pathogen into the body—just enough for the body's __ __34__ __ to react by making antibodies. Passive immnnisation can be used as a way of treating someone who is already sick. Proteins from animal __ __35__ __ are introduced into the patient to give him the necessary antibodies to fight the disease. Dr. Edward Jenner observed that people who had suffered and recovered from a serious disease called smallpox did not get it again. He also noted that victims of a milder disease, cowpox, which they caught from __ __36__ __ , were immune to smallpox. He carried out a successful __ __37__ __ by deliberately giving a child cowpox in order to make him immune to smallpox.",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "ILLNESS/DISEASE"
+            },
+            "points": 1,
+            "order": 32
+        },
+        {
+            "id": "cmg4ua68y000xhce69h042tio",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 4,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0104.mp3",
+                "context_left": "Complete the summary below. Write NO MORE THAN TWO WORDS for each answer. Every day the human body is fighting off __ __31__ __ by destructive pathogens. A person in good health has natural protection in the form of an immune system which works best against familiar microorganisms which may have been encountered during a previous __ __32__ __ or passed on by the mother before or after birth. Vaccination is a way to cause __ __33__ __ immunisation by introducing a small amount of pathogen into the body—just enough for the body's __ __34__ __ to react by making antibodies. Passive immnnisation can be used as a way of treating someone who is already sick. Proteins from animal __ __35__ __ are introduced into the patient to give him the necessary antibodies to fight the disease. Dr. Edward Jenner observed that people who had suffered and recovered from a serious disease called smallpox did not get it again. He also noted that victims of a milder disease, cowpox, which they caught from __ __36__ __ , were immune to smallpox. He carried out a successful __ __37__ __ by deliberately giving a child cowpox in order to make him immune to smallpox.",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "ACTIVE"
+            },
+            "points": 1,
+            "order": 33
+        },
+        {
+            "id": "cmg4ua68y0012hce6621s9ccd",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 4,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [
+                    "https://s4-media1.study4.com/media/gg_imgs/test/444c3d348da9908c25bbfb578d51c993a52b9854.jpg"
+                ],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0104.mp3",
+                "context_left": "Complete the diagram below. Choose your answers from the box below and write the letters A-F next to questions 38-40.\nA. antibody B. agglutination C. antigen D. germs E. plasma F. B-lymphocyte\n",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "F"
+            },
+            "points": 1,
+            "order": 38
+        },
+        {
+            "id": "cmg4ua68y0013hce6y0h7x915",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 4,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [
+                    "https://s4-media1.study4.com/media/gg_imgs/test/444c3d348da9908c25bbfb578d51c993a52b9854.jpg"
+                ],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0104.mp3",
+                "context_left": "Complete the diagram below. Choose your answers from the box below and write the letters A-F next to questions 38-40.\nA. antibody B. agglutination C. antigen D. germs E. plasma F. B-lymphocyte\n",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "A"
+            },
+            "points": 1,
+            "order": 39
+        },
+        {
+            "id": "cmg4ua68y0014hce6drdbamet",
+            "testId": "cmg4ua62k0000hce66sb35kax",
+            "section": 4,
+            "questionType": "SHORT_ANSWER",
+            "content": {
+                "images": [
+                    "https://s4-media1.study4.com/media/gg_imgs/test/444c3d348da9908c25bbfb578d51c993a52b9854.jpg"
+                ],
+                "prompt": "",
+                "tables": [],
+                "audio_src": "https://s4-media1.study4.com/media/simulation_ielts/sim_0104.mp3",
+                "context_left": "Complete the diagram below. Choose your answers from the box below and write the letters A-F next to questions 38-40.\nA. antibody B. agglutination C. antigen D. germs E. plasma F. B-lymphocyte\n",
+                "context_right": ""
+            },
+            "correctAnswer": {
+                "answer": "C"
+            },
+            "points": 1,
+            "order": 40
+        }
+    ]
+}

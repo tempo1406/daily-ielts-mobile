@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1093939074413",
+    "project_id": "daily-ieltsa-88449",
+    "storage_bucket": "daily-ieltsa-88449.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093939074413:android:b28f1937366b99ccbc3664",
+        "android_client_info": {
+          "package_name": "com.trinhquocthang.ieltslearning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsINlspF-8L-yDTAtBUSp2LTAOawQf_qA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
